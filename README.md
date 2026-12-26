@@ -9,17 +9,17 @@ A comprehensive embedded systems project featuring a custom **STM32H743** carrie
 ### Hardware (Custom Carrier Board)
 * **MCU Core:** STMicroelectronics STM32H743 (ARM Cortex-M7 @ up to 480 MHz)
 * **Dual-Channel Output:** Dedicated high-resolution PWM channels with hardware protection and noise filtering for dual servo actuation.
-* **Power Management:** Isolated/regulated power rails designed to handle high-current servo transients without resetting the MCU.
+* **Power Management:** Regulated power rails designed to handle high-current servo transients without resetting the MCU.
 
 ### Firmware (Embedded C / Keil)
 * **Precision Timing:** Hardware timer-based PWM generation with deterministic update rates.
-* **Telemetry Engine:** High-speed data acquisition (current, voltage, position feedback, and system status) transmitted via DMA-driven communication.
+* **Telemetry Engine:** High-speed data acquisition (current, voltage, position feedback, and system status) transmitted via RS232 communication.
 * **Modular Architecture:** Clean separation between hardware abstraction (HAL) and application control logic.
 
 ### Desktop Software (C# / WPF)
-* **Real-Time Visualization:** Live plotting of servo telemetry parameters and system diagnostics.
-* **Data Logging:** Automated export of telemetry sessions for post-processing and performance validation.
-* **Modern UI:** Built with WPF for responsive, high-frame-rate data rendering.
+- **Real-Time Telemetry Display:** Instantaneous monitoring of servo parameters (current, voltage, position) and system diagnostics.
+- **Data Logging:** Automated export of telemetry sessions for post-processing and performance validation.
+- **Modern UI:** Built with WPF for responsive, high-frame-rate data rendering.
 
 ---
 
