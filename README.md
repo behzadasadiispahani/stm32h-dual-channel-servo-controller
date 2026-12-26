@@ -32,19 +32,19 @@ An integrated embedded hardware and desktop software platform built around a cus
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/PCB.png" alt="Hardware Test Setup" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/PCB.png" alt="Hardware Test Setup"  height="240"/>
       <br />
       <sub><b>Custom STM32H743 Carrier Board (Top View)</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Front.png" alt="Custom STM32H743 PCB" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Front.png" alt="Custom STM32H743 PCB"  height="240"/>
       <br />
       <sub><b>Top Layer / Altium 3D Layout</b></sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Back.png" alt="PCB Back View or 3D Render" width="100%"/>
+    <td align="center" colspan="2">
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Back.png" alt="PCB Back View or 3D Render"  height="260"/>
       <br />
       <sub><b>Bottom Layer / Altium 3D Layout</b></sub>
     </td>
@@ -54,13 +54,13 @@ An integrated embedded hardware and desktop software platform built around a cus
 #### 💻 Companion Software (C# WPF Suite)
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/UI%20Servo%20Adj.png" alt="Servo Adjuster WPF UI" width="100%"/>
+    <td align="center" width="60%">
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/UI%20Servo%20Adj.png" alt="Servo Adjuster WPF UI "height="280"/>
       <br />
       <sub><b>Servo Adjuster & Real-Time Control UI</b></sub>
     </td>
-    <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/LOG.jpg" alt="Servo Adjuster WPF UI" width="100%"/>
+    <td align="center" width="40%">
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/LOG.jpg" alt="Servo Adjuster WPF UI" height="280"/>
       <br />
       <sub><b>Sample Logs</b></sub>
     </td>
