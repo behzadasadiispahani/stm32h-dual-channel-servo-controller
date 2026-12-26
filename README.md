@@ -27,8 +27,7 @@ A comprehensive embedded systems project featuring a custom **STM32H743** carrie
 
 * `Firmware/` — STM32H743 source code, peripheral configurations (`.ioc`), and control drivers.
 * `Hardware/` — System architecture diagrams, schematic previews, and PCB renders.
-* `Software/` — C# WPF desktop application source code (`.sln`, XAML views, and telemetry parsers).
-* `Docs/` — Hardware test setup photos, telemetry plots, and validation results.
+* `Console/` — C# WPF desktop application source code (`.sln`, XAML views, and telemetry parsers).
 
 ---
 
