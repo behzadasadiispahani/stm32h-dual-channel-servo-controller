@@ -1,25 +1,23 @@
+
 # Dual-Channel Servo Controller & Telemetry Logger
 
-A comprehensive embedded systems project featuring a custom **STM32H743** carrier board for dual-channel high-precision servo control, paired with a **C# WPF** desktop application for real-time telemetry logging and visualization.
-
----
+An integrated embedded hardware and desktop software platform built around a custom STM32H743 board and a C# WPF utility (Servo Adjuster) for precise dual-channel servo actuation, automated sweep testing, and power telemetry.
 
 ## 🚀 Key Features
 
 ### Hardware (Custom Carrier Board)
-* **MCU Core:** STMicroelectronics STM32H743 (ARM Cortex-M7 @ up to 480 MHz)
-* **Dual-Channel Output:** Dedicated high-resolution PWM channels with hardware protection and noise filtering for dual servo actuation.
-* **Power Management:** Regulated power rails designed to handle high-current servo transients without resetting the MCU.
+• Core Processor: STMicroelectronics STM32H743VIT6 (ARM Cortex-M7) with dedicated ferrite-bead power rail filtering and isolated analog ground (AGND).
+• Programmable Power Architecture: Synchronous buck converter (LM5116) paired with a digital potentiometer (TPL0102 over I2C) for software-adjustable servo supply voltage, alongside isolated 5V/3.3V rails (MAU202 / RT9013).
+• Precision Sensing: High-side current measurement via 1 mΩ shunt resistors and INA240 current-sense amplifiers, supplemented by an external 12-bit ADC (MCP3208) and TLV6001 op-amp buffers.
 
-### Firmware (Embedded C / Keil)
-* **Precision Timing:** Hardware timer-based PWM generation with deterministic update rates.
-* **Telemetry Engine:** High-speed data acquisition (current, voltage, position feedback, and system status) transmitted via RS232 communication.
-* **Modular Architecture:** Clean separation between hardware abstraction (HAL) and application control logic.
+### Firmware (Embedded C - Keil)
+• Deterministic PWM Control: Hardware timer-driven PWM channels with independent channel addressing (Servo 1 ID / Servo 2 ID) and software-enforced boundary protection.
+• Safety & Supply Interlock: Real-time over-current monitoring and remote power-stage switching (Supply Control) via RS232 at 115200 bps.
 
-### Desktop Software (C# / WPF)
-- **Real-Time Telemetry Display:** Instantaneous monitoring of servo parameters (current, voltage, position) and system diagnostics.
-- **Data Logging:** Automated export of telemetry sessions for post-processing and performance validation.
-- **Modern UI:** Built with WPF for responsive, high-frame-rate data rendering.
+### Desktop Software — Servo Adjuster (C# - WPF)
+• Motion & Endurance Testing: Independent channel sweep configuration (From / To angles) supporting both single-cycle (One-Time) and continuous back-and-forth (Continue) durability runs with real-time angular gauges.
+• Safety Limits & Power Control: Configurable travel boundaries (MinDegree / MaxDegree), per-channel current thresholds (MaxCurrent), and one-click servo power rail toggling (Supply ON/OFF).
+• Real-Time Telemetry & Logging: Instantaneous monitoring of Battery Voltage, Supply Voltage, and Supply Current (mA), paired with an exportable event and diagnostic log console.
 
 ---
 
