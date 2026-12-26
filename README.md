@@ -28,6 +28,31 @@ An integrated embedded hardware and desktop software platform built around a cus
 
 ---
 
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="50%">🔧 Hardware Design (PCB)</th>
+      <th align="center" width="50%">💻 Companion Software (WPF)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Front.png" alt="Custom STM32H743 PCB" width="100%"/>
+        <br />
+        <sub><b>Custom STM32H743 Carrier Board</b></sub>
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/UI%20Servo%20Adj.png" alt="Servo Adjuster WPF UI" width="100%"/>
+        <br />
+        <sub><b>C# WPF Telemetry & Testing Suite</b></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ## 🔒 Intellectual Property & Usage Notice
 
 **All Rights Reserved.**  
