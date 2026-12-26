@@ -48,9 +48,6 @@ An integrated embedded hardware and desktop software platform built around a cus
       <br />
       <sub><b>Bottom Layer / Altium 3D Layout</b></sub>
     </td>
-    <td align="center" width="50%">
-      
-    </td>
   </tr>
 </table>
 
