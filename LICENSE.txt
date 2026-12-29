@@ -1,2 +1,9 @@
-
-Copyright (c) 2026 Behzad Asadi Isfahani
+Copyright (c) 2020–2026 Behzad Asadi Isfahani. All Rights Reserved.
+PROPRIETARY AND CONFIDENTIAL — PORTFOLIO & TECHNICAL EVALUATION ONLY
+1. Ownership: All hardware schematics, PCB architectures, communication protocols, firmware samples, software designs, diagrams, and documentation contained in this repository are the sole intellectual property of Behzad Asadi Isfahani.
+2. Permitted Use: Permission is granted solely to view, inspect, and evaluate the contents of this repository for recruitment, technical assessment, and academic/professional review purposes.
+3. Restrictions: Without prior written permission from the copyright holder, you may NOT:
+	• Copy, reproduce, modify, or distribute any part of the hardware designs, schematics, firmware, or software;
+	• Use any part of this work for commercial purposes, manufacturing, or derivative commercial products;
+	• Remove or alter any copyright or proprietary notices.
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
